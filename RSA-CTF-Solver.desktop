@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=RSA CTF Solver
+GenericName=RSA Attack Tool
+Comment=Comprehensive RSA attack tool for CTF competitions
+Exec=python3 /home/kali/Desktop/rsa-ctf-gui/rsa_ctf_gui.py
+Icon=applications-science
+Terminal=false
+Categories=Security;Education;
+Keywords=RSA;CTF;crypto;cryptography;attack;
+StartupNotify=true
